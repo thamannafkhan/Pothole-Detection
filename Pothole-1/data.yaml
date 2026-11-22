@@ -1,0 +1,12 @@
+names:
+- pothole
+nc: 1
+roboflow:
+  license: ODbL v1.0
+  project: pothole-grhzq
+  url: https://app.roboflow.com/tomahhhto/pothole-grhzq/1
+  version: 1
+  workspace: tomahhhto
+test: ../test/images
+train: ../train/images
+val: ../valid/images
